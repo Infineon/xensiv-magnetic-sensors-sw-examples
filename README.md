@@ -13,7 +13,7 @@ Examples are organized as **`<Sensor-Family>/<Sensor>/<Platform>/<Example>`**.
 |---|---|
 | [3D Magnetic Sensors](#3d-magnetic-sensors) | TLE493D-A2B6, TLE493D-P2B6, TLE493D-P3B6 / TLE493D-W3B6, TLE493D-P3I8, TLE493D-W2B6 / TLI493D-W2B6, TLI493D-W2BW |
 | [Angle Sensors](#angle-sensors) | TLE49012 / TLI49012, TLE5012, TLE5501, TLE5502 |
-| [Capacitance Sensors](#capacitance-sensors) | AS8578 |
+| [Capacitive Sensors](#capacitive-sensors) | AS8578 |
 | [Current Sensors](#current-sensors) | TLE4971 / TLI4971 / TLE4972 |
 | [Linear Sensors](#linear-sensors) | TLE4998S4 |
 | [Pressure Sensors](#pressure-sensors) | KP215F1701, KP467 |
@@ -76,14 +76,14 @@ Examples are organized as **`<Sensor-Family>/<Sensor>/<Platform>/<Example>`**.
 
 ---
 
-## Capacitance Sensors
+## Capacitive Sensors
 
 <details>
 <summary><b>Show 1 example</b></summary>
 
 | Sensor | Platform | Example | Description |
 |---|---|---|---|
-| [AS8578](Capacitance-Sensors/as8578) | Arduino | [Cp/Rp with two reference channels](Capacitance-Sensors/as8578/Arduino/as8578_calc_cprp_with_two_ref_channels) | Calculates channel capacitance and resistance using SEN7 and SEN9 as gain and phase references |
+| [AS8578](Capacitive-Sensors/as8578) | Arduino | [Cp/Rp with two reference channels](Capacitive-Sensors/as8578/Arduino/as8578_calc_cprp_with_two_ref_channels) | Calculates channel capacitance and resistance using SEN7 and SEN9 as gain and phase references |
 
 </details>
 
