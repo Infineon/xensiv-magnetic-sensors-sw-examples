@@ -7,12 +7,13 @@ This repository contains software examples for the XENSIV™ magnetic sensors.
 Examples are organized as **`<Sensor-Family>/<Sensor>/<Platform>/<Example>`**.
 
 <details open>
-<summary><b>Overview</b> — 36 examples across 6 sensor families</summary>
+<summary><b>Overview</b> — 37 examples across 7 sensor families</summary>
 
 | Family | Sensors |
 |---|---|
 | [3D Magnetic Sensors](#3d-magnetic-sensors) | TLE493D-A2B6, TLE493D-P2B6, TLE493D-P3B6 / TLE493D-W3B6, TLE493D-P3I8, TLE493D-W2B6 / TLI493D-W2B6, TLI493D-W2BW |
 | [Angle Sensors](#angle-sensors) | TLE49012 / TLI49012, TLE5012, TLE5501, TLE5502 |
+| [Capacitance Sensors](#capacitance-sensors) | AS8578 |
 | [Current Sensors](#current-sensors) | TLE4971 / TLI4971 / TLE4972 |
 | [Linear Sensors](#linear-sensors) | TLE4998S4 |
 | [Pressure Sensors](#pressure-sensors) | KP215F1701, KP467 |
@@ -70,6 +71,19 @@ Examples are organized as **`<Sensor-Family>/<Sensor>/<Platform>/<Example>`**.
 | [TLE5502](Angle-Sensors/TLE5502) | AURIX™ | [TC334, one-time calibration](Angle-Sensors/TLE5502/Aurix/TLE5502_TC334_IntegrationExample/TLE5502_AurixCalibOneTime) | Readout on KIT_A2G_TC334_LITE with one-time calibration |
 | [TLE5502](Angle-Sensors/TLE5502) | AURIX™ | [TC334, on-go calibration](Angle-Sensors/TLE5502/Aurix/TLE5502_TC334_IntegrationExample/TLE5502_AurixCalibOnGo) | Readout on KIT_A2G_TC334_LITE with continuous calibration |
 | [TLE5502](Angle-Sensors/TLE5502) | MOTIX™ | [TLE987x integration](Angle-Sensors/TLE5502/Motix/TLE5502_TLE987x_IntegrationExample) | Sine/cosine differential pairs sampled with the on-chip ADC1 |
+
+</details>
+
+---
+
+## Capacitance Sensors
+
+<details>
+<summary><b>Show 1 example</b></summary>
+
+| Sensor | Platform | Example | Description |
+|---|---|---|---|
+| [AS8578](Capacitance-Sensors/as8578) | Arduino | [Cp/Rp with two reference channels](Capacitance-Sensors/as8578/Arduino/as8578_calc_cprp_with_two_ref_channels) | Calculates channel capacitance and resistance using SEN7 and SEN9 as gain and phase references |
 
 </details>
 

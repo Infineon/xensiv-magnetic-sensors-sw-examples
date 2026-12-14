@@ -1,0 +1,14 @@
+# LLVM-based style with aligned macros and trailing comments, and braces on every
+# if/else/for/while body (MISRA C:2012 rule 15.6).
+BasedOnStyle: LLVM
+IndentWidth: 4
+BreakBeforeBraces: Linux
+AllowShortIfStatementsOnASingleLine: false
+IndentCaseLabels: false
+ColumnLimit: 120
+AllowShortFunctionsOnASingleLine: false
+SortIncludes: false
+AlignConsecutiveMacros: true
+AlignTrailingComments: true
+AlignEscapedNewlines: Left
+InsertBraces: true
